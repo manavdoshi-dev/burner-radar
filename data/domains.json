@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T01:18:00.622700+00:00",
-  "count": 20112,
+  "generated_at": "2026-12-16T16:11:59.224940+00:00",
+  "count": 20075,
   "source_counts": {
     "disposable-email-domains/blocklist": 11752,
     "7c/fakefilter": 10588,
     "ivolo/disposable-email-domains": 121080
   },
-  "classified_count": 2535,
+  "classified_count": 2546,
   "domains": [
     {
       "domain": "0-180.com",
@@ -582,20 +582,6 @@
       ],
       "service": null,
       "first_seen": "2026-06-18",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "0hio.net",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "aspmx1.migadu.com",
-        "aspmx2.migadu.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-01",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -3583,21 +3569,6 @@
       "confidence": 0.8
     },
     {
-      "domain": "24hinbox.com",
-      "sources": [
-        "7c/fakefilter",
-        "disposable-email-domains/blocklist",
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "emailfake.com"
-      ],
-      "service": null,
-      "first_seen": "2026-07-03",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.9
-    },
-    {
       "domain": "24hourmail.net",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -3622,21 +3593,6 @@
       ],
       "service": "tempmail",
       "first_seen": "2026-12-08",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.9
-    },
-    {
-      "domain": "24mail.top",
-      "sources": [
-        "7c/fakefilter",
-        "disposable-email-domains/blocklist",
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "emailfake.com"
-      ],
-      "service": null,
-      "first_seen": "2026-08-06",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.9
     },
@@ -5502,12 +5458,12 @@
         "ivolo/disposable-email-domains"
       ],
       "mx": [
-        "park-mx.above.com"
+        "4homesafety.com"
       ],
-      "service": "tempmail",
+      "service": null,
       "first_seen": "2026-06-18",
       "last_seen_alive": "2026-12-16",
-      "confidence": 0.9
+      "confidence": 0.7
     },
     {
       "domain": "4jcescis.icu",
@@ -6367,19 +6323,6 @@
       ],
       "service": null,
       "first_seen": "2026-06-18",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "5sword.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.jar4.cn"
-      ],
-      "service": null,
-      "first_seen": "2026-12-05",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -7746,19 +7689,6 @@
       ],
       "service": null,
       "first_seen": "2026-08-15",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "8xgei.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "planthree.seihappy.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-14",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -9563,6 +9493,21 @@
       "first_seen": "2026-09-27",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.9
+    },
+    {
+      "domain": "abyis.com",
+      "sources": [
+        "7c/fakefilter",
+        "disposable-email-domains/blocklist"
+      ],
+      "mx": [
+        "mail1.namebrightmail.com",
+        "mail2.namebrightmail.com"
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.8
     },
     {
       "domain": "abyssmail.com",
@@ -12486,19 +12431,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "affcats.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "affcats.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-14",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "affecting.org",
       "sources": [
         "disposable-email-domains/blocklist",
@@ -13631,6 +13563,19 @@
       ],
       "service": null,
       "first_seen": "2026-06-18",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
+      "domain": "aiafrica.xyz",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        ""
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -26677,32 +26622,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "aws-mail-free-2454.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "email.chatgpt.org.uk"
-      ],
-      "service": null,
-      "first_seen": "2026-12-11",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "aws-mail-free-2524.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "email.chatgpt.org.uk"
-      ],
-      "service": null,
-      "first_seen": "2026-12-14",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "aws-mail-free-2704.dynv6.net",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -26725,19 +26644,6 @@
       ],
       "service": null,
       "first_seen": "2026-12-06",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "aws-mail-free-2775.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "email.chatgpt.org.uk"
-      ],
-      "service": null,
-      "first_seen": "2026-12-08",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -26898,19 +26804,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "aws-mail-free-4014.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "email.chatgpt.org.uk"
-      ],
-      "service": null,
-      "first_seen": "2026-12-06",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "aws-mail-free-4017.dynv6.net",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -26924,19 +26817,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "aws-mail-free-4131.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "email.chatgpt.org.uk"
-      ],
-      "service": null,
-      "first_seen": "2026-12-09",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "aws-mail-free-4206.dynv6.net",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -26946,19 +26826,6 @@
       ],
       "service": null,
       "first_seen": "2026-12-11",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "aws-mail-free-4257.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "email.chatgpt.org.uk"
-      ],
-      "service": null,
-      "first_seen": "2026-12-14",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -26985,19 +26852,6 @@
       ],
       "service": null,
       "first_seen": "2026-12-14",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "aws-mail-free-4550.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "email.chatgpt.org.uk"
-      ],
-      "service": null,
-      "first_seen": "2026-12-08",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -27067,19 +26921,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "aws-mail-free-4885.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "email.chatgpt.org.uk"
-      ],
-      "service": null,
-      "first_seen": "2026-12-09",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "aws-mail-free-4920.dynv6.net",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -27089,19 +26930,6 @@
       ],
       "service": null,
       "first_seen": "2026-12-09",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "aws-mail-free-493.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "email.chatgpt.org.uk"
-      ],
-      "service": null,
-      "first_seen": "2026-12-11",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -30289,19 +30117,6 @@
       "first_seen": "2026-07-27",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.9
-    },
-    {
-      "domain": "bareck.net",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.network-visions.de"
-      ],
-      "service": null,
-      "first_seen": "2026-12-16",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
     },
     {
       "domain": "bareed.ws",
@@ -44478,19 +44293,6 @@
       "confidence": 0.9
     },
     {
-      "domain": "capricornh.my.id",
-      "sources": [
-        "7c/fakefilter"
-      ],
-      "mx": [
-        "generator.email"
-      ],
-      "service": null,
-      "first_seen": "2026-09-18",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "caps7.com",
       "sources": [
         "7c/fakefilter",
@@ -45032,6 +44834,21 @@
       "first_seen": "2026-08-15",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
+    },
+    {
+      "domain": "carrys.site",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
     },
     {
       "domain": "cars2.club",
@@ -46972,6 +46789,19 @@
       "confidence": 0.7
     },
     {
+      "domain": "chahojoon.com",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "smtp.google.com"
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
       "domain": "chaiberia.us",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -47823,20 +47653,6 @@
       ],
       "mx": [
         "mx.cheekyart.net.cust.b.hostedemail.com"
-      ],
-      "service": null,
-      "first_seen": "2026-08-14",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "cheezoo.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mx1.emailsrvr.com",
-        "mx2.emailsrvr.com"
       ],
       "service": null,
       "first_seen": "2026-08-14",
@@ -49612,19 +49428,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "cityhubz.tokyo",
-      "sources": [
-        "7c/fakefilter"
-      ],
-      "mx": [
-        "emailfake.com"
-      ],
-      "service": null,
-      "first_seen": "2026-06-18",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "citylightsart.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -50008,19 +49811,6 @@
       "first_seen": "2026-06-18",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.8
-    },
-    {
-      "domain": "classicaltantra.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.classicaltantra.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-10",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
     },
     {
       "domain": "classicebook.com",
@@ -60849,19 +60639,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "datthocu.xyz",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        ""
-      ],
-      "service": null,
-      "first_seen": "2026-12-16",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "datum2.com",
       "sources": [
         "disposable-email-domains/blocklist",
@@ -63154,19 +62931,6 @@
       "first_seen": "2026-06-18",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.8
-    },
-    {
-      "domain": "denizlipostasi.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mx.yandex.net"
-      ],
-      "service": null,
-      "first_seen": "2026-06-18",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
     },
     {
       "domain": "denomla.com",
@@ -66027,7 +65791,7 @@
         "ivolo/disposable-email-domains"
       ],
       "mx": [
-        "emailfake.com"
+        "mail.diplom-voronesh.ru"
       ],
       "service": null,
       "first_seen": "2026-07-24",
@@ -66389,6 +66153,19 @@
       ],
       "service": null,
       "first_seen": "2026-07-23",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
+      "domain": "disefl.com",
+      "sources": [
+        "7c/fakefilter"
+      ],
+      "mx": [
+        ""
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -68706,19 +68483,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "donymails.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.jar4.cn"
-      ],
-      "service": null,
-      "first_seen": "2026-09-28",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "doobb.com",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -70521,7 +70285,7 @@
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "generator.email"
+        "mail.eye-mail.net"
       ],
       "service": null,
       "first_seen": "2026-06-18",
@@ -72962,6 +72726,19 @@
       ],
       "service": null,
       "first_seen": "2026-07-08",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
+      "domain": "dyyar.com",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        ""
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -79317,6 +79094,21 @@
       "confidence": 0.9
     },
     {
+      "domain": "endozogkqq.site",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
+    },
+    {
       "domain": "endtest-mail.io",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -80062,7 +79854,7 @@
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "mail-server-1.tronics.dev"
+        "mail-server-3.tronics.dev"
       ],
       "service": null,
       "first_seen": "2026-06-18",
@@ -80529,19 +80321,6 @@
       ],
       "service": null,
       "first_seen": "2026-06-18",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "ericjwallace.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.ericjwallace.com"
-      ],
-      "service": null,
-      "first_seen": "2026-11-23",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -82594,19 +82373,6 @@
       ],
       "service": null,
       "first_seen": "2026-08-01",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "ewebrus.com",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "mail.jar4.cn"
-      ],
-      "service": null,
-      "first_seen": "2026-11-29",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -86160,15 +85926,15 @@
       "confidence": 0.9
     },
     {
-      "domain": "faxapdf.com",
+      "domain": "fax4sa.com",
       "sources": [
         "ivolo/disposable-email-domains"
       ],
       "mx": [
-        "mail.jar4.cn"
+        "mail.eye-mail.net"
       ],
       "service": null,
-      "first_seen": "2026-11-07",
+      "first_seen": "2026-12-16",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -90933,19 +90699,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "flyjet.net",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "flyjet.net"
-      ],
-      "service": null,
-      "first_seen": "2026-12-10",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "flypicks.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -91606,6 +91359,21 @@
       "first_seen": "2026-06-18",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.8
+    },
+    {
+      "domain": "forestonline.top",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
     },
     {
       "domain": "forexlist.in",
@@ -92302,6 +92070,19 @@
       "confidence": 0.7
     },
     {
+      "domain": "fpmatrix.com",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        ""
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
       "domain": "fpol.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -92338,19 +92119,6 @@
       ],
       "service": null,
       "first_seen": "2026-06-18",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "fqreleased.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.jar4.cn"
-      ],
-      "service": null,
-      "first_seen": "2026-12-04",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -98441,6 +98209,21 @@
       "confidence": 0.7
     },
     {
+      "domain": "gfdyhrtyre.site",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
+    },
+    {
       "domain": "gfsw.de",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -98989,12 +98772,12 @@
         "ivolo/disposable-email-domains"
       ],
       "mx": [
-        "alltheemails.com"
+        "mail.h-email.net"
       ],
-      "service": null,
+      "service": "anonymbox",
       "first_seen": "2026-08-16",
       "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
+      "confidence": 0.9
     },
     {
       "domain": "gigglefern.lol",
@@ -99447,19 +99230,6 @@
       ],
       "service": null,
       "first_seen": "2026-07-06",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "gizmobd.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "gizmobd.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-13",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -103112,19 +102882,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "gpt-mail-free-3093.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "email.chatgpt.org.uk"
-      ],
-      "service": null,
-      "first_seen": "2026-12-11",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "gpt-mail-free-3127.dynv6.net",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -104844,6 +104601,23 @@
       "confidence": 0.7
     },
     {
+      "domain": "graphictee.store",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "eforward1.registrar-servers.com",
+        "eforward2.registrar-servers.com",
+        "eforward3.registrar-servers.com",
+        "eforward4.registrar-servers.com",
+        "eforward5.registrar-servers.com"
+      ],
+      "service": "owlymail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
+    },
+    {
       "domain": "grassdev.com",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -105735,19 +105509,6 @@
       ],
       "mx": [
         "parking1.kv.de"
-      ],
-      "service": null,
-      "first_seen": "2026-08-13",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "grupobhk.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.grupobhk.com"
       ],
       "service": null,
       "first_seen": "2026-08-13",
@@ -112864,6 +112625,21 @@
       "confidence": 0.7
     },
     {
+      "domain": "hofffe.site",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
+    },
+    {
       "domain": "hoffren.nu",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -115192,6 +114968,19 @@
       "confidence": 0.7
     },
     {
+      "domain": "hrof.net",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        ""
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
       "domain": "hrose.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -116009,6 +115798,21 @@
       "first_seen": "2026-07-25",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
+    },
+    {
+      "domain": "hunredy.site",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
     },
     {
       "domain": "huntarapp.com",
@@ -119372,6 +119176,21 @@
       "confidence": 0.7
     },
     {
+      "domain": "igri.cc",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
+    },
+    {
       "domain": "igrounehb.com",
       "sources": [
         "7c/fakefilter"
@@ -121409,6 +121228,19 @@
       ],
       "service": null,
       "first_seen": "2026-07-06",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
+      "domain": "incrediemail.com",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "incrediemail.com"
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -134039,6 +133871,21 @@
       "confidence": 0.7
     },
     {
+      "domain": "kerrilid.win",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
+    },
+    {
       "domain": "kervunio.store",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -134048,6 +133895,19 @@
       ],
       "service": null,
       "first_seen": "2026-11-22",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
+      "domain": "kesehatantubuh.com",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "kesehatantubuh.com"
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -135755,19 +135615,6 @@
       ],
       "service": null,
       "first_seen": "2026-09-07",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "kkdty.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "email.gravityengine.cc.kkdty.dynv6.net"
-      ],
-      "service": null,
-      "first_seen": "2026-10-15",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -137673,19 +137520,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "ksframem.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.avc3.icu"
-      ],
-      "service": null,
-      "first_seen": "2026-12-09",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "ksis.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -138246,6 +138080,23 @@
       "first_seen": "2026-06-18",
       "last_seen_alive": "2026-12-16",
       "confidence": 1.0
+    },
+    {
+      "domain": "kush.academy",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "eforward1.registrar-servers.com",
+        "eforward2.registrar-servers.com",
+        "eforward3.registrar-servers.com",
+        "eforward4.registrar-servers.com",
+        "eforward5.registrar-servers.com"
+      ],
+      "service": "owlymail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
     },
     {
       "domain": "kusma.org",
@@ -139187,19 +139038,6 @@
       ],
       "service": null,
       "first_seen": "2026-06-18",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "laggybit.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.pickelhost.com"
-      ],
-      "service": null,
-      "first_seen": "2026-11-11",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -142041,8 +141879,8 @@
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "maildikwtkyxosuahhupo.lesobprovermail.com",
-        "mailfemzbhjacuttlmyuw.lesobprovermail.com"
+        "maildupowxsjfrznzeued.lesobprovermail.com",
+        "mailfvdifbigydlbzimii.lesobprovermail.com"
       ],
       "service": null,
       "first_seen": "2026-09-29",
@@ -143106,19 +142944,6 @@
       ],
       "service": null,
       "first_seen": "2026-06-18",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "likemaxcare.com",
-      "sources": [
-        "7c/fakefilter"
-      ],
-      "mx": [
-        "mail.sachchonloc.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-09",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -144859,20 +144684,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "loan101.pro",
-      "sources": [
-        "disposable-email-domains/blocklist",
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "loan101.pro"
-      ],
-      "service": null,
-      "first_seen": "2026-11-26",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.8
-    },
-    {
       "domain": "loanexp.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -145077,19 +144888,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "lockaya.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.jar3.cn"
-      ],
-      "service": null,
-      "first_seen": "2026-12-05",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "lockout.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -145140,19 +144938,6 @@
       ],
       "service": null,
       "first_seen": "2026-06-18",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "lodores.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.jar3.cn"
-      ],
-      "service": null,
-      "first_seen": "2026-11-30",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -146649,6 +146434,20 @@
       ],
       "service": null,
       "first_seen": "2026-10-29",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
+      "domain": "luck-win.com",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "hzmx01.mxmail.netease.com",
+        "hzmx02.mxmail.netease.com"
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -148537,19 +148336,6 @@
       "first_seen": "2026-06-18",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.8
-    },
-    {
-      "domain": "mail-cart.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.mail-cart.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-06",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
     },
     {
       "domain": "mail-click.net",
@@ -152632,19 +152418,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "mailreds.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        ""
-      ],
-      "service": null,
-      "first_seen": "2026-12-16",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "mailres.net",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -153089,19 +152862,6 @@
       ],
       "service": null,
       "first_seen": "2026-08-14",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "mailspam.xyz",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        ""
-      ],
-      "service": null,
-      "first_seen": "2026-12-14",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -160685,6 +160445,21 @@
       "confidence": 0.7
     },
     {
+      "domain": "milouikn2.site",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
+    },
+    {
       "domain": "milwaukeepolo.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -161901,20 +161676,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "mkzaso.com",
-      "sources": [
-        "7c/fakefilter",
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "mail.mkzaso.com"
-      ],
-      "service": null,
-      "first_seen": "2026-11-23",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.8
-    },
-    {
       "domain": "ml244.site",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -162224,19 +161985,6 @@
       "first_seen": "2026-06-18",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.8
-    },
-    {
-      "domain": "mnqlm.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.jar3.cn"
-      ],
-      "service": null,
-      "first_seen": "2026-11-25",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
     },
     {
       "domain": "mnst.de",
@@ -168850,22 +168598,6 @@
       "first_seen": "2026-06-18",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
-    },
-    {
-      "domain": "mymail90.com",
-      "sources": [
-        "disposable-email-domains/blocklist",
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "route1.mx.cloudflare.net",
-        "route2.mx.cloudflare.net",
-        "route3.mx.cloudflare.net"
-      ],
-      "service": "tempmail",
-      "first_seen": "2026-12-09",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 1.0
     },
     {
       "domain": "mymailbag.com",
@@ -176072,28 +175804,13 @@
       "confidence": 0.7
     },
     {
-      "domain": "nokorweb.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mx.zoho.com",
-        "mx2.zoho.com",
-        "mx3.zoho.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-09",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "nolettersbox.com",
       "sources": [
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "maildzqjyaankbqbmidtq.nolettersbox.com",
-        "mailfqrhmceejdqmufuaf.nolettersbox.com"
+        "maildfjmoujzpabyszpng.nolettersbox.com",
+        "mailfdoybjvchfvabeseq.nolettersbox.com"
       ],
       "service": null,
       "first_seen": "2026-09-28",
@@ -177010,8 +176727,8 @@
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "maildjgjkqjayjbbipdua.notboxletters.com",
-        "mailfcdkksdnuqqlkiijc.notboxletters.com"
+        "mailddgghgkijmilcdxxu.notboxletters.com",
+        "mailftyprqvxoukyegmvp.notboxletters.com"
       ],
       "service": null,
       "first_seen": "2026-07-21",
@@ -177162,8 +176879,8 @@
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "maildyqksiafqsebpikpj.notlettersmail.com",
-        "mailfzkxnxzvhvfjonjbq.notlettersmail.com"
+        "maildqsdkiraaxmkiwblw.notlettersmail.com",
+        "mailfkopkyymkxppctphl.notlettersmail.com"
       ],
       "service": null,
       "first_seen": "2026-12-10",
@@ -179306,6 +179023,19 @@
       "confidence": 0.7
     },
     {
+      "domain": "object.space",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        ""
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
       "domain": "objectmail.com",
       "sources": [
         "disposable-email-domains/blocklist",
@@ -179808,19 +179538,6 @@
       "first_seen": "2026-10-23",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.8
-    },
-    {
-      "domain": "ofanda.com",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "mail.jar4.cn"
-      ],
-      "service": null,
-      "first_seen": "2026-12-07",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
     },
     {
       "domain": "ofdyn.com",
@@ -181068,19 +180785,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "ollbiz.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.ollbiz.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-11",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "olsonassociates.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -182023,12 +181727,12 @@
         "ivolo/disposable-email-domains"
       ],
       "mx": [
-        "park-mx.above.com"
+        "mx156.hostedmxserver.com"
       ],
-      "service": "tempmail",
+      "service": null,
       "first_seen": "2026-09-19",
       "last_seen_alive": "2026-12-16",
-      "confidence": 0.9
+      "confidence": 0.7
     },
     {
       "domain": "onewaymail.com",
@@ -182084,21 +181788,6 @@
       "first_seen": "2026-06-28",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
-    },
-    {
-      "domain": "oniaj.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "route1.mx.cloudflare.net",
-        "route2.mx.cloudflare.net",
-        "route3.mx.cloudflare.net"
-      ],
-      "service": "tempmail",
-      "first_seen": "2026-12-04",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.9
     },
     {
       "domain": "onionred.com",
@@ -183924,19 +183613,6 @@
       "confidence": 0.9
     },
     {
-      "domain": "osendingwr.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.jar3.cn"
-      ],
-      "service": null,
-      "first_seen": "2026-12-01",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "osifixtech.com.mx",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -183963,32 +183639,6 @@
       "first_seen": "2026-06-18",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.9
-    },
-    {
-      "domain": "osmanlawoffice.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "sitemail.everyone.net"
-      ],
-      "service": null,
-      "first_seen": "2026-07-11",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "osmanlinetwork.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "osmanlinetwork.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-14",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
     },
     {
       "domain": "osmye.com",
@@ -189771,19 +189421,6 @@
       "confidence": 0.8
     },
     {
-      "domain": "phoenixdate.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        ""
-      ],
-      "service": null,
-      "first_seen": "2026-12-11",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "phoenixquote.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -195461,19 +195098,6 @@
       "confidence": 0.8
     },
     {
-      "domain": "primaryale.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.jre6.cn"
-      ],
-      "service": null,
-      "first_seen": "2026-12-04",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "primate.de",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -199160,6 +198784,19 @@
       "confidence": 0.7
     },
     {
+      "domain": "q2b.ru",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "r3.domainparking.reg.ru"
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
       "domain": "q74.ru",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -199594,6 +199231,23 @@
       "first_seen": "2026-06-18",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
+    },
+    {
+      "domain": "qhesnwv.com",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "eforward1.registrar-servers.com",
+        "eforward2.registrar-servers.com",
+        "eforward3.registrar-servers.com",
+        "eforward4.registrar-servers.com",
+        "eforward5.registrar-servers.com"
+      ],
+      "service": "owlymail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
     },
     {
       "domain": "qhgs.com",
@@ -204984,19 +204638,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "remail7.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.jar4.cn"
-      ],
-      "service": null,
-      "first_seen": "2026-11-16",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "remarkable.rocks",
       "sources": [
         "disposable-email-domains/blocklist",
@@ -206500,19 +206141,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "richardeugenestewart-com.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "sitemail.everyone.net"
-      ],
-      "service": null,
-      "first_seen": "2026-07-23",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "richardon.biz.id",
       "sources": [
         "7c/fakefilter"
@@ -207681,21 +207309,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "riwayeh.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "route1.mx.cloudflare.net",
-        "route2.mx.cloudflare.net",
-        "route3.mx.cloudflare.net"
-      ],
-      "service": "tempmail",
-      "first_seen": "2026-12-08",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.9
-    },
-    {
       "domain": "riyadi.online",
       "sources": [
         "7c/fakefilter",
@@ -208231,19 +207844,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "robothandcook.cfd",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "tinyhost.shop"
-      ],
-      "service": null,
-      "first_seen": "2026-09-22",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "robustq.com",
       "sources": [
         "7c/fakefilter",
@@ -208623,19 +208223,6 @@
       ],
       "service": null,
       "first_seen": "2026-08-03",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "romaniansalsafestival.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.eye-mail.net"
-      ],
-      "service": null,
-      "first_seen": "2026-06-18",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -211081,7 +210668,7 @@
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "generator.email"
+        "mail.eye-mail.net"
       ],
       "service": null,
       "first_seen": "2026-06-18",
@@ -214672,19 +214259,6 @@
       "confidence": 0.8
     },
     {
-      "domain": "seebergs.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.seebergs.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-14",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "seedancespace.shop",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -215267,7 +214841,7 @@
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "mail-server-1.tronics.dev"
+        "mail-server-3.tronics.dev"
       ],
       "service": null,
       "first_seen": "2026-06-18",
@@ -221797,19 +221371,6 @@
       ],
       "service": null,
       "first_seen": "2026-09-04",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "smartvs.xyz",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        ""
-      ],
-      "service": null,
-      "first_seen": "2026-12-11",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -228778,7 +228339,7 @@
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "mail-server-1.tronics.dev"
+        "mail-server-3.tronics.dev"
       ],
       "service": null,
       "first_seen": "2026-06-18",
@@ -229916,6 +229477,19 @@
       ],
       "service": null,
       "first_seen": "2026-06-18",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
+      "domain": "sudoorsandesh.com",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "sudoorsandesh.com"
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -233144,6 +232718,21 @@
       "confidence": 0.8
     },
     {
+      "domain": "taiv8.fun",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
+    },
+    {
       "domain": "taiwan.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -236273,7 +235862,7 @@
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "mail-server-1.tronics.dev"
+        "mail-server-3.tronics.dev"
       ],
       "service": null,
       "first_seen": "2026-06-18",
@@ -240661,6 +240250,21 @@
       "confidence": 0.7
     },
     {
+      "domain": "threeday.site",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
+    },
+    {
       "domain": "threepp.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -243763,14 +243367,12 @@
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "route1.mx.cloudflare.net",
-        "route2.mx.cloudflare.net",
-        "route3.mx.cloudflare.net"
+        "_dc-mx.a98d5ceba086.sillysocks.shop"
       ],
-      "service": "tempmail",
+      "service": null,
       "first_seen": "2026-11-01",
       "last_seen_alive": "2026-12-16",
-      "confidence": 0.9
+      "confidence": 0.7
     },
     {
       "domain": "toolourles.tech",
@@ -244931,6 +244533,19 @@
       ],
       "service": null,
       "first_seen": "2026-10-12",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
+      "domain": "toy-tech.ru",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "mail.toy-tech.ru"
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -247777,19 +247392,6 @@
       ],
       "service": null,
       "first_seen": "2026-08-16",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "tst999.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.jar3.cn"
-      ],
-      "service": null,
-      "first_seen": "2026-11-30",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -251678,19 +251280,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "upclube.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mx.uhserver.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-11",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "upcmaill.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -252141,7 +251730,7 @@
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "mail-server-1.tronics.dev"
+        "mail-server-3.tronics.dev"
       ],
       "service": null,
       "first_seen": "2026-06-18",
@@ -254060,19 +253649,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "vaxce.com",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        "mail.vaxce.com"
-      ],
-      "service": null,
-      "first_seen": "2026-12-11",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "vay.kr",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -254927,6 +254503,20 @@
       ],
       "service": null,
       "first_seen": "2026-06-18",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.7
+    },
+    {
+      "domain": "vent-krasnodar.ru",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "mx1.beget.com",
+        "mx2.beget.com"
+      ],
+      "service": null,
+      "first_seen": "2026-12-16",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -256668,19 +256258,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "viral-hub.xyz",
-      "sources": [
-        "ivolo/disposable-email-domains"
-      ],
-      "mx": [
-        ""
-      ],
-      "service": null,
-      "first_seen": "2026-12-14",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "viralclothes.com",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -258176,6 +257753,21 @@
       "first_seen": "2026-08-03",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
+    },
+    {
+      "domain": "voucherskuy.com",
+      "sources": [
+        "7c/fakefilter"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
     },
     {
       "domain": "vouchfor.app",
@@ -266052,19 +265644,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "wyoxafp.com",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "wyoxafp.com"
-      ],
-      "service": null,
-      "first_seen": "2026-06-18",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "wyvernia.net",
       "sources": [
         "ivolo/disposable-email-domains"
@@ -266203,6 +265782,21 @@
       "first_seen": "2026-06-18",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
+    },
+    {
+      "domain": "x1000000.site",
+      "sources": [
+        "ivolo/disposable-email-domains"
+      ],
+      "mx": [
+        "route1.mx.cloudflare.net",
+        "route2.mx.cloudflare.net",
+        "route3.mx.cloudflare.net"
+      ],
+      "service": "tempmail",
+      "first_seen": "2026-12-16",
+      "last_seen_alive": "2026-12-16",
+      "confidence": 0.9
     },
     {
       "domain": "x1ix.com",
@@ -269844,19 +269438,6 @@
       ],
       "service": null,
       "first_seen": "2026-07-27",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "yc08.cn",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "email.chatgpt.org.uk"
-      ],
-      "service": null,
-      "first_seen": "2026-11-04",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
@@ -273799,8 +273380,8 @@
         "disposable-email-domains/blocklist"
       ],
       "mx": [
-        "maildiraebswcijujyvwm.zeronerbacomail.com",
-        "mailflbeablgunsrairfr.zeronerbacomail.com"
+        "maildaagtvgjpiyfabqgr.zeronerbacomail.com",
+        "mailfutckgsugliecruxh.zeronerbacomail.com"
       ],
       "service": null,
       "first_seen": "2026-07-03",
@@ -275820,19 +275401,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "zzzzzzzzzzzzzz-3535.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "tinyhost.shop"
-      ],
-      "service": null,
-      "first_seen": "2026-10-15",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "zzzzzzzzzzzzzz-3928.dynv6.net",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -275937,19 +275505,6 @@
       "confidence": 0.7
     },
     {
-      "domain": "zzzzzzzzzzzzzz-7619.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "tinyhost.shop"
-      ],
-      "service": null,
-      "first_seen": "2026-10-15",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
       "domain": "zzzzzzzzzzzzzz-7911.dynv6.net",
       "sources": [
         "disposable-email-domains/blocklist"
@@ -275972,19 +275527,6 @@
       ],
       "service": null,
       "first_seen": "2026-12-06",
-      "last_seen_alive": "2026-12-16",
-      "confidence": 0.7
-    },
-    {
-      "domain": "zzzzzzzzzzzzzz-8079.dynv6.net",
-      "sources": [
-        "disposable-email-domains/blocklist"
-      ],
-      "mx": [
-        "tinyhost.shop"
-      ],
-      "service": null,
-      "first_seen": "2026-10-15",
       "last_seen_alive": "2026-12-16",
       "confidence": 0.7
     },
