@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-19T10:59:47.357936+00:00",
+  "generated_at": "2026-12-20T11:04:33.285451+00:00",
   "services": [
     {
       "service": "anonymbox",
-      "domain_count": 143,
+      "domain_count": 141,
       "domains": [
         "10minutemail.de",
         "129.in",
-        "2br.in",
         "69postix.info",
         "8mail.com",
         "929.be",
@@ -121,7 +120,6 @@
         "streetwisemail.com",
         "students.fresno.edul.com",
         "suport.com",
-        "tampabaycoalition.com",
         "tepzo.com",
         "thevaporhut.com",
         "threadgenius.co",
@@ -463,6 +461,7 @@
         "100dollarburger.com",
         "12499aaa.com",
         "1609006.com",
+        "1vpn.net",
         "2c0.net",
         "4d2.online",
         "4shots.club",
@@ -911,7 +910,6 @@
         "visualpro.online",
         "vivarack.com",
         "vote4tomorrow.org",
-        "vouchfor.app",
         "vulnerable.host",
         "washi.store",
         "webhostingwebsite.info",
@@ -1008,7 +1006,7 @@
     },
     {
       "service": "tempmail",
-      "domain_count": 1471,
+      "domain_count": 1474,
       "domains": [
         "0-mail.com",
         "000476.com",
@@ -1204,6 +1202,7 @@
         "business-agent.info",
         "businessmail.com",
         "bussaco.com",
+        "butcherity.com",
         "buy-blog.com",
         "buyliquidatedstock.com",
         "bvhrk.com",
@@ -2316,6 +2315,7 @@
         "top-telechargement-sites.com",
         "topmail2.com",
         "totobet.club",
+        "towintztf.top",
         "tpg24.com",
         "tradingview.my.id",
         "trainingpedia.online",
@@ -2363,6 +2363,7 @@
         "vertexinbox.com",
         "vertexium.net",
         "veruvercomail.com",
+        "vesdev01.shop",
         "vhan.tech",
         "viewleaders.com",
         "vip.aiot.eu.org",
