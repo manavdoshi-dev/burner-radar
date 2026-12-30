@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:43:44.524764+00:00",
+  "generated_at": "2026-12-30T13:03:01.056855+00:00",
   "services": [
     {
       "service": "anonymbox",
@@ -446,7 +446,7 @@
     },
     {
       "service": "owlymail",
-      "domain_count": 466,
+      "domain_count": 464,
       "domains": [
         "0sp.me",
         "0xmiikee.com",
@@ -472,7 +472,6 @@
         "ahem.email",
         "ahliqq.info",
         "ahliqq.org",
-        "aiprogenitor.com",
         "alphadev.online",
         "ambilqq.com",
         "amoksystems.com",
@@ -883,7 +882,6 @@
         "unidoxx.com",
         "valid.digital",
         "varaprasadh.dev",
-        "vdcasino366.com",
         "vegas-x.app",
         "velar.cloud",
         "velkam.org",
@@ -987,7 +985,7 @@
     },
     {
       "service": "tempmail",
-      "domain_count": 1540,
+      "domain_count": 1541,
       "domains": [
         "0-mail.com",
         "000476.com",
@@ -1225,6 +1223,8 @@
         "chestcloudx.com",
         "chewydonut.com",
         "childlifeamerica.tech",
+        "choicepointprg.net",
+        "choner.cn",
         "chongqilai.cc",
         "chratechbeest.club",
         "chrisitina.com",
@@ -1541,7 +1541,6 @@
         "gty.com",
         "guiavip.net",
         "gumaygo.com",
-        "gunapedia.org",
         "gurpz.com",
         "gxemail.men",
         "gyan-netra.com",
@@ -1616,6 +1615,7 @@
         "iigmail.com",
         "ilt.ctu.edu.gr",
         "ima-md.com",
+        "iminimalm.com",
         "immaterials.org",
         "improvolympic.com",
         "inaby.com",
@@ -1718,7 +1718,6 @@
         "kurin.sbs",
         "kuyzstore.com",
         "kwikway.com",
-        "kzccv.com",
         "lagicantiik.com",
         "lagushare.me",
         "laketerrace.sbs",
@@ -1810,6 +1809,7 @@
         "mailschain.com",
         "mailshun.com",
         "mailsource.info",
+        "mailsy.top",
         "mailusa.tech",
         "mailvn.top",
         "maintenances.us",
@@ -1819,7 +1819,6 @@
         "maltacp.com",
         "manchesterlandsurveying.com",
         "manually.site",
-        "mapadeonce.com",
         "maripottery.com",
         "marrakech-airport.com",
         "marstur.com",
@@ -1930,6 +1929,7 @@
         "nextoc.com",
         "nexushost.site",
         "nezuka.net",
+        "ngainitr.com",
         "ngstudio.org",
         "nguyenvuquocanh.com",
         "nhcareerinstitute.org",
@@ -2072,7 +2072,6 @@
         "pyxislearn.web.id",
         "pyxium.my.id",
         "qakexpected.com",
-        "qiott.com",
         "qnlburied.com",
         "qofocused.com",
         "qqqwwwil.men",
@@ -2392,6 +2391,7 @@
         "ulusalmedya.net",
         "ulxag.us",
         "uman.com",
+        "unicreatures.com",
         "unimbalr.com",
         "upperemails.com",
         "ureee.us",
@@ -2482,7 +2482,6 @@
         "xn--rhqv96g.tv",
         "xolox.xyz",
         "xrap.de",
-        "xsecrt.com",
         "xsnipersquad.com",
         "xsnipersquad.site",
         "xsnipersquad.space",
@@ -2615,7 +2614,7 @@
     },
     {
       "service": "yopmail",
-      "domain_count": 94,
+      "domain_count": 93,
       "domains": [
         "0cd.cn",
         "adgloselche.esmtp.biz",
@@ -2707,7 +2706,6 @@
         "yopmail.kro.kr",
         "yopmail.net",
         "yourmailtoday.com",
-        "ywzmb.top",
         "zeropolly.com",
         "zinfighkildo.ftpserver.biz",
         "zx81.ovh"
