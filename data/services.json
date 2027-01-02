@@ -1,12 +1,13 @@
 {
-  "generated_at": "2027-01-01T13:51:09.909601+00:00",
+  "generated_at": "2027-01-02T12:24:54.060847+00:00",
   "services": [
     {
       "service": "anonymbox",
-      "domain_count": 133,
+      "domain_count": 134,
       "domains": [
         "10minutemail.de",
         "129.in",
+        "2br.in",
         "69postix.info",
         "8mail.com",
         "929.be",
@@ -984,7 +985,7 @@
     },
     {
       "service": "tempmail",
-      "domain_count": 1531,
+      "domain_count": 1534,
       "domains": [
         "0-mail.com",
         "000476.com",
@@ -1291,6 +1292,7 @@
         "danica1121.club",
         "dapdigital.site",
         "daphnee1818.site",
+        "dartsgirls.com",
         "datacogin.com",
         "datamind.icu",
         "dayone.pw",
@@ -1564,6 +1566,7 @@
         "helmade.xyz",
         "herbert1818.site",
         "heroicepics.com",
+        "herplan.com",
         "heximail.com",
         "heybabel.com",
         "heyzalo.vn",
@@ -1832,7 +1835,6 @@
         "mianfeibuluo.com",
         "micasapropia.com",
         "mideastpower.com",
-        "mierdamail.com",
         "miexpediente.com",
         "migrate.codes",
         "millimnava.info",
@@ -2024,7 +2026,6 @@
         "plexflux.app",
         "poemment.com",
         "pokeett.site",
-        "policiman.com",
         "popularclub.com",
         "popuptvs.net",
         "postcm.com",
@@ -2116,6 +2117,7 @@
         "romemcguigan.com",
         "roslit.site",
         "rotomails.co.uk",
+        "rowanlane.info",
         "royalrosebrides.com",
         "rppkn.com",
         "rumahpremium.com",
@@ -2352,6 +2354,7 @@
         "traslex.com",
         "treso.me",
         "trickypixie.com",
+        "triumphlotto.com",
         "trojanvmesswrt.dpdns.org",
         "trommlergroup.com",
         "truckandvanland.com",
@@ -2387,6 +2390,7 @@
         "uselessje.dev",
         "uselesswebsites.net",
         "usmajor.us",
+        "uspmail.com",
         "ustvgo.click",
         "uwillsuc.pw",
         "v7ecub.com",
@@ -2603,7 +2607,7 @@
     },
     {
       "service": "yopmail",
-      "domain_count": 92,
+      "domain_count": 93,
       "domains": [
         "0cd.cn",
         "adgloselche.esmtp.biz",
@@ -2674,6 +2678,7 @@
         "spam.kernel42.com",
         "super.lgbt",
         "suppdiwaren.ddns.me.uk",
+        "techxs.dx.am",
         "test.actess.fr",
         "tivo.camdvr.org",
         "toolbox.ovh",
